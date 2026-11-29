@@ -136,6 +136,7 @@
 | [0013-roman-to-integer](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/0189-rotate-array) |
 | [1486-xor-operation-in-an-array](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/1486-xor-operation-in-an-array) |
+| [1688-count-of-matches-in-tournament](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [2544-alternating-digit-sum](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/2544-alternating-digit-sum) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
@@ -219,6 +220,7 @@
 | [0682-baseball-game](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/0682-baseball-game) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/1389-create-target-array-in-the-given-order) |
 | [1603-design-parking-system](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/1603-design-parking-system) |
+| [1688-count-of-matches-in-tournament](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 ## Binary Search
