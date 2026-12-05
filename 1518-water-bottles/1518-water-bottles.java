@@ -1,12 +1,11 @@
 class Solution {
     public int numWaterBottles(int numBottles, int numExchange) {
-       int drinks = numBottles;
-       int emptyBottles = numBottles;
+        int totalBottles = numBottles;
 
-       while(emptyBottles >= numExchange) {
-            drinks += emptyBottles/numExchange;
-            emptyBottles = emptyBottles/numExchange + emptyBottles%numExchange;
-       }
-       return drinks;
+        while(numBottles >= numExchange) {
+            totalBottles += numBottles/numExchange;
+            numBottles = numBottles/numExchange + numBottles%numExchange;
+        }
+        return totalBottles;
     }
 }
