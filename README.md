@@ -153,6 +153,7 @@
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/3726-remove-zeros-in-decimal-representation) |
 ## String
 |  |
 | ------- |
@@ -242,6 +243,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/3726-remove-zeros-in-decimal-representation) |
 ## Binary Search
 |  |
 | ------- |
