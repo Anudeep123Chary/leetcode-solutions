@@ -7,7 +7,7 @@ class Solution {
             sb.append(word1.charAt(idx1++));
             sb.append(word2.charAt(idx2++));
         }
-        while(idx1 < word1.length()) {
+        while(idx1 < word1.length()){
             sb.append(word1.charAt(idx1++));
         }
         while(idx2 < word2.length()) {
