@@ -46,6 +46,7 @@
 | [0619-biggest-single-number](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/0619-biggest-single-number) |
 | [0620-not-boring-movies](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/0620-not-boring-movies) |
 | [1045-customers-who-bought-all-products](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/1045-customers-who-bought-all-products) |
+| [1070-product-sales-analysis-iii](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/1070-product-sales-analysis-iii) |
 | [1075-project-employees-i](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/1075-project-employees-i) |
 | [1211-queries-quality-and-percentage](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/1211-queries-quality-and-percentage) |
 | [1251-average-selling-price](https://github.com/Anudeep123Chary/leetcode-solutions/tree/master/1251-average-selling-price) |
